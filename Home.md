@@ -27,3 +27,11 @@ windbg-mcp --help
 ## 🖥️ Live WinDbg GUI Visual Stepping
 
 When attached to a desktop **WinDbg GUI** (`WinDbgX` / `DbgX.Shell.exe`) server (`.server tcp:port=5005`), WinDbgX-MCP streams live intent banners (`=== [AI INTENT]: <reasoning> ===`), DML colorized milestone blocks, and moves the disassembly cursor in real-time inside your desktop debugger window!
+
+---
+
+## 📖 Real-World Case Study & Example
+
+For a complete end-to-end demonstration of **WinDbgX-MCP** tool usage — including automated assembly disassembly, algorithm extraction, key calculation for `GigaApp.exe`, and live visual stepping — check out our published research case study:
+
+👉 **[WinDbgX-MCP AI Reverse Engineering Protocol (GigaApp Case Study)](https://mnemonic-re.github.io/research-notebook/research/windbgx-mcp-ai-reverse-engineering-protocol/)**
