@@ -1,5 +1,7 @@
 # DebugExt (`de.dll`) Command Catalog
 
+> 📌 **Full Command Reference**: Read the complete public document at [`guides/RE_Commands.md`](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/RE_Commands.md).
+
 `DebugExt` (`de.dll`) brings x64dbg-style analysis, DML-colorized output, telescoping pointer analysis, and security auditing directly into WinDbg / CDB sessions.
 
 ---

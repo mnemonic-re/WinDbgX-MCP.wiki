@@ -1,5 +1,7 @@
 # Advanced Usage & Architecture
 
+> 📌 **Full Architecture Source**: Read the complete public document at [`guides/Advanced_Usage_Guide.md`](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/Advanced_Usage_Guide.md).
+
 WinDbgX-MCP supports 4 primary connection modes:
 
 1. **Crash Dump Triage (`open_cdb_dump`)**: Automated triage of `.dmp` crash files.

@@ -1,5 +1,7 @@
 # AI Agent Operational Guide & Visual Stepping Protocol
 
+> 📌 **Full Guide Source**: Read the complete public document at [`guides/AI_Guide.md`](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/AI_Guide.md).
+
 This guide establishes the mandatory operational protocols and directory rules for AI agents interacting with **WinDbgMCP**.
 
 ---

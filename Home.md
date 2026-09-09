@@ -4,12 +4,16 @@ Welcome to the official documentation wiki for **WinDbgX-MCP** — an open-sourc
 
 ---
 
-## ⚡ Quick Navigation
+## 📚 Operational & Setup Guides Index
 
-* 🚀 **[[AI-Guide]]**: Master operational directives, directory hygiene, and live visual stepping protocols.
-* 🛠️ **[[DebugExt-Command-Catalog]]**: Full reference of native WinDbg and extended `DebugExt` (`!de.*`) bang commands.
-* 🔑 **[[Multi-Provider-Setup]]**: Environment variable configuration for 17 AI providers (Gemini, Claude, OpenAI, DeepSeek, Groq, Ollama, LM Studio).
-* ⚙️ **[[Advanced-Usage-&-Architecture]]**: Remote CDB attachment, kernel debugging (KDNET/Pipes), and multi-session orchestration.
+All primary documentation guides are hosted directly in our repository under [`guides/`](https://github.com/mnemonic-re/WinDbgX-MCP/tree/main/guides):
+
+- 📖 **[Real-World Case Study & Tool Usage Example](https://mnemonic-re.github.io/research-notebook/research/windbgx-mcp-ai-reverse-engineering-protocol/)**: Live benchmark demonstration of automated assembly reversing, keygen algorithm extraction, and visual stepping on `GigaApp.exe`.
+- 🔑 **[AI Provider Setup & Environment Guide](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/AI_Provider_Setup_Guide.md)**: Detailed configuration for Google Gemini, OpenAI, Anthropic, Mistral, Groq, Cerebras, Ollama, LM Studio, and OpenRouter outside of IDEs (PowerShell, CMD, Bash) and inside MCP host JSONs.
+- 🚀 **[AI Operational & Reversing Guide](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/AI_Guide.md)**: Workspace directory hygiene rules (`analysis/<TARGET>/`), token-efficient live reversing protocols, and command reference catalogs.
+- 🛠️ **[WinDbg & DebugExt RE Command Reference](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/RE_Commands.md)**: Complete command reference catalog for native WinDbg / CDB commands and DebugExt (`de.dll`) bang commands (`!de.*`).
+- ⚙️ **[Advanced Usage & Multi-Session Guide](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/Advanced_Usage_Guide.md)**: Full architecture guide for remote CDB servers, kernel debugging, and multi-client setups.
+- 🏗️ **[Developer & Architecture Guide](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/CLAUDE.md)**: Internal developer guide, environment setup, and design rules for WinDbgMCP contributors.
 
 ---
 
@@ -27,11 +31,3 @@ windbg-mcp --help
 ## 🖥️ Live WinDbg GUI Visual Stepping
 
 When attached to a desktop **WinDbg GUI** (`WinDbgX` / `DbgX.Shell.exe`) server (`.server tcp:port=5005`), WinDbgX-MCP streams live intent banners (`=== [AI INTENT]: <reasoning> ===`), DML colorized milestone blocks, and moves the disassembly cursor in real-time inside your desktop debugger window!
-
----
-
-## 📖 Real-World Case Study & Example
-
-For a complete end-to-end demonstration of **WinDbgX-MCP** tool usage — including automated assembly disassembly, algorithm extraction, key calculation for `GigaApp.exe`, and live visual stepping — check out our published research case study:
-
-👉 **[WinDbgX-MCP AI Reverse Engineering Protocol (GigaApp Case Study)](https://mnemonic-re.github.io/research-notebook/research/windbgx-mcp-ai-reverse-engineering-protocol/)**

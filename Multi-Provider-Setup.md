@@ -1,5 +1,7 @@
 # Multi-AI Provider Setup Guide
 
+> 📌 **Full Setup Source**: Read the complete public document at [`guides/AI_Provider_Setup_Guide.md`](https://github.com/mnemonic-re/WinDbgX-MCP/blob/main/guides/AI_Provider_Setup_Guide.md).
+
 WinDbgMCP supports 17 AI provider configurations read at runtime from environment variables.
 
 ---
